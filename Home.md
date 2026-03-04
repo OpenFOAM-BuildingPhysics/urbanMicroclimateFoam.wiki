@@ -4,6 +4,7 @@ An open-source solver for coupled physical processes modeling urban microclimate
 
 ---
 
+Dr. Clément Nevers, Email: clement.nevers@usherbrooke.ca
 Dr. Aytaç Kubilay, Email: akubilay@ethz.ch
 
 Contributors:<br>
